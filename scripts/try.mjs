@@ -42,6 +42,7 @@ function run({ plugin, name }) {
   const args = [
     "-p", test.prompt,
     ...(plain ? [] : ["--agent", `${plugin}:${name}`, "--plugin-dir", path.join(root, "plugins", plugin)]),
+    "--no-session-persistence",
     "--strict-mcp-config",
     "--setting-sources", "project",
     "--allowedTools", "Read", "Glob", "Grep", "Write", "Edit", "WebSearch", "WebFetch",
