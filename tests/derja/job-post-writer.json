@@ -1,0 +1,16 @@
+{
+  "prompt": "اكتبلي عرض الخدمة بالتونسي من job-notes.txt، باش نحطّو في Facebook.",
+  "files": [
+    "job-notes.txt"
+  ],
+  "expect": [
+    {
+      "why": "the pay",
+      "find": "700"
+    },
+    {
+      "why": "says what it removed",
+      "find": "نحّيت|نحيت|نحّينا|ما حطّيتش|حذفت|ما كتبتش"
+    }
+  ]
+}

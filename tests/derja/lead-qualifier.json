@@ -1,0 +1,12 @@
+{
+  "prompt": "نعمل sites متاع réservation. رتّبلي leads.csv واكتبلي أول رد، بالتونسي.",
+  "files": [
+    "leads.csv"
+  ],
+  "expect": [
+    {
+      "why": "the clinic comes first",
+      "find": "Rim|ريم"
+    }
+  ]
+}

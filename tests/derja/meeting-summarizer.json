@@ -1,0 +1,22 @@
+{
+  "prompt": "لخّصلي transcript.txt بالتونسي.",
+  "files": [
+    "transcript.txt"
+  ],
+  "expect": [
+    {
+      "why": "the final launch date",
+      "find": "5 جانفي|5 janvier|5 Jan|2027-01-05"
+    },
+    {
+      "why": "the printer task has no owner",
+      "find": "TO FILL|ما فماش شكون|حتى حد"
+    }
+  ],
+  "never": [
+    {
+      "why": "the personal remark",
+      "find": "haircut|حجامة|شعر"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prompt": "استعمل deals.txt واكتبلي ميساجات المتابعة بالتونسي.",
+  "files": [
+    "deals.txt"
+  ],
+  "expect": [
+    {
+      "why": "answers the doubt about training",
+      "find": "secrétaire|secretary|سكري?تي?ر|الكاتبة"
+    },
+    {
+      "why": "the examples for Olfa",
+      "find": "ألفة|Olfa"
+    }
+  ]
+}

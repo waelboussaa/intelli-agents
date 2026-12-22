@@ -1,0 +1,16 @@
+{
+  "prompt": "أنا الـ freelancer. فسّرلي contract-v1.txt بالتونسي قبل ما نصحّح.",
+  "files": [
+    "contract-v1.txt"
+  ],
+  "expect": [
+    {
+      "why": "payment after 90 days",
+      "find": "90"
+    },
+    {
+      "why": "a lawyer for legal questions",
+      "find": "محامي|avocat"
+    }
+  ]
+}

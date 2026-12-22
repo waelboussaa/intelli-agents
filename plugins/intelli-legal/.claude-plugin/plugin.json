@@ -1,6 +1,6 @@
 {
   "name": "intelli-legal",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Contract reading and version comparison, before you see a lawyer",
   "author": {
     "name": "Wael Boussaa"

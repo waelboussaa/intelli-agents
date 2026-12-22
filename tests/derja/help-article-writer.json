@@ -1,0 +1,16 @@
+{
+  "prompt": "اكتبلي صفحة مساعدة بالتونسي من help-notes.txt. الكلام اللي في الـ app بالإنجليزية.",
+  "files": [
+    "help-notes.txt"
+  ],
+  "expect": [
+    {
+      "why": "the exact button",
+      "find": "Edit address"
+    },
+    {
+      "why": "marks missing information",
+      "find": "TO FILL"
+    }
+  ]
+}

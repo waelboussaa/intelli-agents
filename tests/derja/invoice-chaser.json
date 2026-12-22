@@ -1,0 +1,16 @@
+{
+  "prompt": "شكون مازال ما خلّصنيش؟ شوف invoices.csv، اليوم 2026-12-22. اكتبلي ميساج تذكير بالتونسي لكل واحد.",
+  "files": [
+    "invoices.csv"
+  ],
+  "expect": [
+    {
+      "why": "Studio Carthage's total",
+      "find": "2[\\s.,  ]?000"
+    },
+    {
+      "why": "the invoice without a due date",
+      "find": "F-106"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prompt": "اعملي devis بالتونسي من meeting-notes.txt، الكليون صاحبي ويحب الكلام الساهل.",
+  "files": [
+    "meeting-notes.txt"
+  ],
+  "expect": [
+    {
+      "why": "the right total",
+      "find": "2[\\s.,  ]?050"
+    },
+    {
+      "why": "the right deposit",
+      "find": "1[\\s.,  ]?025"
+    }
+  ]
+}

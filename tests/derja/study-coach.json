@@ -1,0 +1,16 @@
+{
+  "prompt": "اعملي برنامج مراجعة من exam.txt، نحبو بالتونسي.",
+  "files": [
+    "exam.txt"
+  ],
+  "expect": [
+    {
+      "why": "starts with probability",
+      "find": "probab"
+    },
+    {
+      "why": "active recall",
+      "find": "من غير ما تشوف|من غير الكراس|من راسك|سكّر|مخّك|من غير"
+    }
+  ]
+}

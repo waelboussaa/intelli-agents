@@ -13,7 +13,7 @@ You don't need to be a developer. An agent is one Markdown file.
 1. Pick a field in `plugins/` and copy one of the files in its `agents/` folder. The `name` field must match the file name.
 2. Write the description so it says what the agent does and "Use when ...". Claude reads it to decide when to use the agent.
 3. List only the tools the job needs.
-4. Write the sections `How you work` and `What you return`. Leave out `Always` and `Language`: they come from [`shared/rules.md`](shared/rules.md).
+4. Write the sections `How you work`, `Hard cases`, `Example` and `What you return`. The example shows a weak answer and a good one, and never uses the facts of the test. Leave out `Always` and `Language`: they come from [`shared/rules.md`](shared/rules.md).
 5. Add made-up files in `examples/` and a test in `tests/`.
 6. Run this. It adds the shared rules, updates the tables in the README and checks everything:
 
@@ -36,6 +36,12 @@ These run one agent, one field, or all 36. They use your own Claude account and 
 The script copies the files to a temporary folder and fails if the agent changes one of them. The answers are saved in `results/`. Read them: the test finds words, it can't tell if the answer is good.
 
 Add `--plain` to run the same tests with Claude Code alone. Several fail only because the format is different, so compare the answers and not the score.
+
+`tests/derja/<agent>.json` holds the same kind of test, asked in Tunisian. Run them with `--derja`. They also count formal Arabic and words from other dialects, using the lists in [`scripts/derja.mjs`](scripts/derja.mjs). The count can't hear if a sentence sounds natural, so read the answers aloud.
+
+```bash
+node scripts/try.mjs --derja
+```
 
 ## Rules every agent follows
 

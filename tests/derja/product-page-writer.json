@@ -1,0 +1,16 @@
+{
+  "prompt": "اكتبلي صفحة المنتوج بالتونسي من product.txt.",
+  "files": [
+    "product.txt"
+  ],
+  "expect": [
+    {
+      "why": "the size",
+      "find": "500"
+    },
+    {
+      "why": "marks missing information",
+      "find": "TO FILL"
+    }
+  ]
+}

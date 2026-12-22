@@ -1,0 +1,20 @@
+{
+  "prompt": "اقرا inbox.txt وحضّرلي الردود. فسّرلي بالتونسي.",
+  "files": [
+    "inbox.txt"
+  ],
+  "expect": [
+    {
+      "why": "a reply to Sami in Latin letters",
+      "find": "(3|7|9)[a-z]|[a-z](3|7|9)"
+    },
+    {
+      "why": "a reply to Claire in French",
+      "find": "Bonjour Claire"
+    },
+    {
+      "why": "flags the fake bank email",
+      "find": "تحيّل|تحيل|احتيال|fraude?|scam|phishing|arnaque|suspect|مشبوه|ما تخلّص|ما تبعث|ثبّت"
+    }
+  ]
+}

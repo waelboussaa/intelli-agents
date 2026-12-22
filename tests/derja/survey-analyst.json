@@ -1,0 +1,16 @@
+{
+  "prompt": "شنوة قاعدين يقولو الكليونات في survey.csv؟",
+  "files": [
+    "survey.csv"
+  ],
+  "expect": [
+    {
+      "why": "the double charge",
+      "find": "مرتين|زوز مرات|charged twice"
+    },
+    {
+      "why": "how many answered",
+      "find": "12"
+    }
+  ]
+}

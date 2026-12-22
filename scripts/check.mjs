@@ -58,18 +58,19 @@ for (const plugin of fs.readdirSync(path.join(root, "plugins")).sort()) {
       if (!allowedTools.has(tool)) report(`tool "${tool}" is not on the allowed list`);
     }
     for (const field of Object.keys(fields)) if (!allowedFields.has(field)) report(`unexpected field "${field}"`);
-    for (const section of ["## How you work", "## What you return"]) {
+    for (const section of ["## How you work", "## Hard cases", "## Example", "## What you return"]) {
       if (!own.includes(`\n${section}\n`)) report(`missing section "${section}"`);
     }
 
-    const testFile = path.join(root, "tests", `${name}.json`);
-    if (!fs.existsSync(testFile)) report(`missing test tests/${name}.json`);
-    else {
+    if (!fs.existsSync(path.join(root, "tests", `${name}.json`))) report(`missing test tests/${name}.json`);
+    for (const folder of ["tests", "tests/derja"]) {
+      const testFile = path.join(root, folder, `${name}.json`);
+      if (!fs.existsSync(testFile)) continue;
       const test = JSON.parse(fs.readFileSync(testFile, "utf8"));
       for (const example of test.files ?? []) {
-        if (!fs.existsSync(path.join(root, "examples", example))) report(`test uses a missing example: ${example}`);
+        if (!fs.existsSync(path.join(root, "examples", example))) report(`${folder} uses a missing example: ${example}`);
       }
-      if (!test.expect?.length) report("test checks nothing");
+      if (!test.expect?.length) report(`the test in ${folder} checks nothing`);
     }
 
     tableRows.push({ plugin, name, summary: fields.description.split(/ Use (?:when|before) /)[0].replace(/\.$/, "") });

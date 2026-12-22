@@ -1,0 +1,16 @@
+{
+  "prompt": "ننجم نخلّص كل شي في جانفي؟ شوف cash.txt.",
+  "files": [
+    "cash.txt"
+  ],
+  "expect": [
+    {
+      "why": "the shortfall",
+      "find": "300"
+    },
+    {
+      "why": "the lowest balance",
+      "find": "365"
+    }
+  ]
+}

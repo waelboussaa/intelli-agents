@@ -1,0 +1,16 @@
+{
+  "prompt": "حضّرلي الردود على reviews.txt. الـ avis هذوما الكل كتبوهم توانسة، جاوبهم بالتونسي.",
+  "files": [
+    "reviews.txt"
+  ],
+  "expect": [
+    {
+      "why": "the oven",
+      "find": "فور|four|كوشة|oven"
+    },
+    {
+      "why": "Leila's review is flagged",
+      "find": "محامي|avocat|assurance|عموم|public|قدّام الناس|ما تجاوبش|ما كتبتش|ما حضّرتش|ما نجاوبوش|تليفون|كلّمها"
+    }
+  ]
+}

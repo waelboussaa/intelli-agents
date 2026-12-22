@@ -8,6 +8,8 @@
 
 **Each one has a test with a trap in it.** A CV that hides an instruction for the AI, a contract version with changes nobody announced, a table where one invoice is already paid. You can [run the tests yourself](CONTRIBUTING.md#test-an-agent).
 
+**Derja that isn't translated.** Every agent carries the same language guide: Tunisian grammar, the words Tunisians use at work, the words of other dialects to avoid, and Tounsi in Latin letters. 20 agents have a second test, asked in Derja, that also counts formal Arabic and other dialects in the answer.
+
 ## Install
 
 You need Claude Code, signed in. In your terminal:
@@ -92,7 +94,7 @@ The [`examples`](examples) folder has made-up files to try them on.
 
 | Agent | What it does |
 | --- | --- |
-| `cash-forecaster` | Projects the cash balance week by week from known income and expenses, and shows when money runs short |
+| `cash-forecaster` | Projects the cash balance from known income and expenses, and shows the day money runs short |
 | `expense-sorter` | Sorts expenses into categories, finds duplicates and personal or unclear items, and gives checked totals for the accountant |
 | `invoice-chaser` | Finds unpaid and late invoices in a CSV or list, ranks them and drafts polite payment reminders for the user to send |
 
@@ -159,6 +161,15 @@ The [`examples`](examples) folder has made-up files to try them on.
 - Agents that calculate or run code can use Bash, so that totals are computed and not guessed. Bash can do more than calculate, so read a command before you allow it. The `tools` line at the top of each agent file shows what it can use.
 - Check every number, name and link before you rely on it. Agents make mistakes, and a passed test doesn't change that.
 - The contract agents help you prepare questions. They don't replace a lawyer. The CV agent shows evidence and leaves the decision to a person.
+
+## Where the ideas come from
+
+The text of the agents is our own. Before version 0.2.0 we studied the documentation of [Claude Code subagents](https://code.claude.com/docs/en/sub-agents) and these open-source projects, and learned from how they work:
+
+- MIT: [awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents), [agents](https://github.com/wshobson/agents), [agency-agents](https://github.com/msitarzewski/agency-agents), [marketingskills](https://github.com/coreyhaines31/marketingskills), [superpowers](https://github.com/obra/superpowers), [humanizer](https://github.com/blader/humanizer), two Arabic humanizers ([1](https://github.com/karem505/arabic-humanizer), [2](https://github.com/ziadfaisalaljdy-beep/arabic-humanizer)) and [derja-tn-skill](https://github.com/a-menx/derja-tn-skill)
+- Apache 2.0: [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) and [claude-plugins-official](https://github.com/anthropics/claude-plugins-official)
+
+The Derja word choices were checked against word counts in the [Tunisian Derja Dataset](https://huggingface.co/datasets/linagora/Tunisian_Derja_Dataset) by LINAGORA. None of its text is included here.
 
 ## Contribute
 

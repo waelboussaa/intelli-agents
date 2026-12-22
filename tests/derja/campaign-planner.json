@@ -1,0 +1,16 @@
+{
+  "prompt": "حضّرلي الـ campagne اللي في campaign-brief.txt، بالتونسي.",
+  "files": [
+    "campaign-brief.txt"
+  ],
+  "expect": [
+    {
+      "why": "the budget total",
+      "find": "300"
+    },
+    {
+      "why": "a stop threshold",
+      "find": "وقّف|نوقفو|توقف|نوقّفو|توقّف|حبّس"
+    }
+  ]
+}

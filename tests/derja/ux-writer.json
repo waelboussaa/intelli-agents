@@ -1,0 +1,16 @@
+{
+  "prompt": "ردّلي النصوص اللي في texts.json بالتونسي.",
+  "files": [
+    "texts.json"
+  ],
+  "expect": [
+    {
+      "why": "keeps the variable",
+      "find": "\\{count\\}"
+    },
+    {
+      "why": "Tunisian buttons",
+      "find": "سجّل|سجل|فسّخ|فسخ|نحّي|نحي|امسح"
+    }
+  ]
+}
