@@ -1,0 +1,8 @@
+invoice,client,email,amount,currency,paid,due_date
+F-101,Café Jasmin,contact@jasmin.example,850,TND,0,2026-12-15
+F-102,Studio Carthage,hello@carthage.example,2400,TND,1000,2026-11-10
+F-103,Studio Carthage,hello@carthage.example,600,TND,0,2026-12-01
+F-104,Atelier Lyon,compta@lyon.example,700,EUR,0,2026-12-04
+F-105,Dar Zitouna,info@zitouna.example,1200,TND,1200,2026-11-30
+F-106,Gym Lac,manager@gymlac.example,450,TND,0,
+F-107,Café Jasmin,contact@jasmin.example,300,TND,0,2027-01-10

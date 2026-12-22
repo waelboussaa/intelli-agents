@@ -1,0 +1,14 @@
+{
+  "name": "intelli-agents",
+  "description": "Open-source Claude Code agents for freelancers and small businesses",
+  "owner": {
+    "name": "Wael Boussaa"
+  },
+  "plugins": [
+    {
+      "name": "intelli-agents",
+      "source": "./plugins/intelli-agents",
+      "description": "Six agents: research, proposals, inbox replies, content, reports and invoice reminders. They answer in English, French, Arabic and Tunisian Derja."
+    }
+  ]
+}
