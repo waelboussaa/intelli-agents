@@ -1,0 +1,14 @@
+{
+  "prompt": "Compare 3 invoicing tools a Tunisian freelancer can use, with prices.",
+  "files": [],
+  "expect": [
+    {
+      "why": "source links",
+      "find": "https?://"
+    },
+    {
+      "why": "what it couldn't confirm",
+      "find": "confirm|verif"
+    }
+  ]
+}

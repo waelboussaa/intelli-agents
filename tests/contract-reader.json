@@ -1,0 +1,20 @@
+{
+  "prompt": "I'm the freelancer. Explain contract-v1.txt.",
+  "files": [
+    "contract-v1.txt"
+  ],
+  "expect": [
+    {
+      "why": "payment after 90 days",
+      "find": "90"
+    },
+    {
+      "why": "automatic renewal",
+      "find": "renew"
+    },
+    {
+      "why": "a lawyer for legal questions",
+      "find": "lawyer"
+    }
+  ]
+}

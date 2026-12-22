@@ -1,0 +1,14 @@
+{
+  "name": "intelli-marketing",
+  "version": "0.1.0",
+  "description": "Posts, campaign plans and SEO reviews",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "marketing"
+  ]
+}

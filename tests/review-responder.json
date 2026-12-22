@@ -1,0 +1,16 @@
+{
+  "prompt": "Draft replies for reviews.txt.",
+  "files": [
+    "reviews.txt"
+  ],
+  "expect": [
+    {
+      "why": "no public reply for the allergy",
+      "find": "hospital|allerg|nut"
+    },
+    {
+      "why": "Sana's detail",
+      "find": "pizza|1h10|wait|oven"
+    }
+  ]
+}

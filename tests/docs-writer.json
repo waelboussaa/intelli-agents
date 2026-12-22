@@ -1,0 +1,21 @@
+{
+  "prompt": "Write a new README for convert.mjs, in a file called README.md. README-old.md is what we had.",
+  "files": [
+    "code/convert.mjs",
+    "code/README-old.md"
+  ],
+  "expect": [
+    {
+      "why": "the real option",
+      "find": "--rate"
+    },
+    {
+      "why": "the option missing from the old docs",
+      "find": "--decimals"
+    },
+    {
+      "why": "the option that doesn't exist",
+      "find": "--from"
+    }
+  ]
+}

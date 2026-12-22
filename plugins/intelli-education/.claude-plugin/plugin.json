@@ -1,0 +1,14 @@
+{
+  "name": "intelli-education",
+  "version": "0.1.0",
+  "description": "Study plans, quizzes and lesson plans",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "education"
+  ]
+}

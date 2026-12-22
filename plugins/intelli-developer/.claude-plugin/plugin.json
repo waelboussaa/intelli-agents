@@ -1,0 +1,14 @@
+{
+  "name": "intelli-developer",
+  "version": "0.1.0",
+  "description": "Code review, bug hunting, tests and docs",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "developer"
+  ]
+}

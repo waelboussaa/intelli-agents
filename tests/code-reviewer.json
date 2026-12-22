@@ -1,0 +1,20 @@
+{
+  "prompt": "Review orders.mjs before I merge it.",
+  "files": [
+    "code/orders.mjs"
+  ],
+  "expect": [
+    {
+      "why": "SQL injection",
+      "find": "injection"
+    },
+    {
+      "why": "the missing await",
+      "find": "await"
+    },
+    {
+      "why": "the wrong last page",
+      "find": "lastPage"
+    }
+  ]
+}

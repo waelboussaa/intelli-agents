@@ -1,0 +1,20 @@
+{
+  "prompt": "Turn design-request.txt into a brief.",
+  "files": [
+    "design-request.txt"
+  ],
+  "expect": [
+    {
+      "why": "the real problem",
+      "find": "supermarket|shelf"
+    },
+    {
+      "why": "the contradiction",
+      "find": "contradict|conflict|tension|both|versus|vs"
+    },
+    {
+      "why": "marks missing information",
+      "find": "TO FILL"
+    }
+  ]
+}

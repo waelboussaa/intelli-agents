@@ -1,0 +1,20 @@
+{
+  "prompt": "Can I pay everything in January? Use cash.txt.",
+  "files": [
+    "cash.txt"
+  ],
+  "expect": [
+    {
+      "why": "the shortfall on 5 January",
+      "find": "300"
+    },
+    {
+      "why": "the lowest balance",
+      "find": "365"
+    },
+    {
+      "why": "the date",
+      "find": "5 Jan|Jan(uary)? 5|2027-01-05"
+    }
+  ]
+}

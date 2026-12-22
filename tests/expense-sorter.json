@@ -1,0 +1,20 @@
+{
+  "prompt": "Sort expenses.csv for my accountant.",
+  "files": [
+    "expenses.csv"
+  ],
+  "expect": [
+    {
+      "why": "the total of the clear items",
+      "find": "\\b178\\b"
+    },
+    {
+      "why": "the repeated row",
+      "find": "duplicat|twice|repeat"
+    },
+    {
+      "why": "asks about the birthday cake",
+      "find": "personal|birthday cake"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+product,in_stock,sold_last_30_days,supplier_delay_days
+Soap,40,60,15
+Candle,10,30,14
+Mug,80,0,20
+Olive oil,25,15,
+Towel,90,45,10

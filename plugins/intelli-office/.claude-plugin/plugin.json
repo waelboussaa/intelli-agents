@@ -1,0 +1,14 @@
+{
+  "name": "intelli-office",
+  "version": "0.1.0",
+  "description": "Research, inbox replies, meeting summaries and reports",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "office"
+  ]
+}

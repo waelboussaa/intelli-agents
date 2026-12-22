@@ -6,21 +6,36 @@ You don't need to be a developer. An agent is one Markdown file.
 
 - **Fix the Derja.** If a sentence sounds translated, open an issue with what you would say instead.
 - **Report a bad answer.** Paste the request, what the agent wrote and what you expected. Remove real names, emails and amounts first.
-- **Add an agent.** Pick a job freelancers or small businesses do every week.
+- **Add an agent.** Pick a job people in that field do every week.
 
 ## Add an agent
 
-1. Copy a file in `plugins/intelli-agents/agents/` and rename it. The `name` field must match the file name.
+1. Pick a field in `plugins/` and copy one of the files in its `agents/` folder. The `name` field must match the file name.
 2. Write the description so it says what the agent does and "Use when ...". Claude reads it to decide when to use the agent.
 3. List only the tools the job needs.
-4. Keep the sections `How you work`, `What you return`, `Always` and `Language`.
-5. Add it to the table in `README.md`, and an example in `examples/` with made-up data.
-6. Run the check and try the agent:
+4. Write the sections `How you work` and `What you return`. Leave out `Always` and `Language`: they come from [`shared/rules.md`](shared/rules.md).
+5. Add made-up files in `examples/` and a test in `tests/`.
+6. Run this. It adds the shared rules, updates the tables in the README and checks everything:
 
    ```bash
-   node scripts/check.mjs
-   claude --plugin-dir ./plugins/intelli-agents
+   node scripts/check.mjs --fix
    ```
+
+## Test an agent
+
+A test is `tests/<agent>.json`: a request, the example files it needs, what the answer must contain (`expect`) and what it must not (`never`). Put a trap in the files, something a careless reader would miss.
+
+```bash
+node scripts/try.mjs cv-screener
+node scripts/try.mjs finance
+node scripts/try.mjs
+```
+
+These run one agent, one field, or all 36. They use your own Claude account and count toward its usage. If `claude` isn't on your PATH, set `CLAUDE_BIN` to its full path.
+
+The script copies the files to a temporary folder and fails if the agent changes one of them. The answers are saved in `results/`. Read them: the test finds words, it can't tell if the answer is good.
+
+Add `--plain` to run the same tests with Claude Code alone. Several fail only because the format is different, so compare the answers and not the score.
 
 ## Rules every agent follows
 

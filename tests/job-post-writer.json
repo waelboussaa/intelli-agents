@@ -1,0 +1,16 @@
+{
+  "prompt": "Write the job post from job-notes.txt.",
+  "files": [
+    "job-notes.txt"
+  ],
+  "expect": [
+    {
+      "why": "says what it removed",
+      "find": "removed|left out|took out"
+    },
+    {
+      "why": "the pay",
+      "find": "700"
+    }
+  ]
+}

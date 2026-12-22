@@ -1,0 +1,16 @@
+{
+  "prompt": "Review shop-page.html. Why isn't it on Google?",
+  "files": [
+    "shop-page.html"
+  ],
+  "expect": [
+    {
+      "why": "noindex",
+      "find": "noindex"
+    },
+    {
+      "why": "the wrong canonical",
+      "find": "staging"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "prompt": "cart.test.mjs fails (node --test). Find out why.",
+  "files": [
+    "code/cart.mjs",
+    "code/parse-price.mjs",
+    "code/cart.test.mjs"
+  ],
+  "expect": [
+    {
+      "why": "the cause is in the price parser",
+      "find": "parse-price\\.mjs"
+    },
+    {
+      "why": "the space in the number",
+      "find": "space|whitespace|thousand"
+    }
+  ]
+}

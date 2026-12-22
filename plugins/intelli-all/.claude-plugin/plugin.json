@@ -1,0 +1,27 @@
+{
+  "name": "intelli-all",
+  "version": "0.1.0",
+  "description": "Installs the agents of all twelve fields",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents"
+  ],
+  "dependencies": [
+    "intelli-office",
+    "intelli-sales",
+    "intelli-marketing",
+    "intelli-finance",
+    "intelli-developer",
+    "intelli-design",
+    "intelli-data",
+    "intelli-people",
+    "intelli-education",
+    "intelli-support",
+    "intelli-legal",
+    "intelli-shop"
+  ]
+}

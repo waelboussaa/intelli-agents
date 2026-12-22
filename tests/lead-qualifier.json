@@ -1,0 +1,16 @@
+{
+  "prompt": "I build booking websites. Sort leads.csv and draft the first replies.",
+  "files": [
+    "leads.csv"
+  ],
+  "expect": [
+    {
+      "why": "the clinic comes first",
+      "find": "Rim"
+    },
+    {
+      "why": "the seller is not a lead",
+      "find": "not a lead"
+    }
+  ]
+}

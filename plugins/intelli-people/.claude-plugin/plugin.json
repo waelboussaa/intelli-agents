@@ -1,0 +1,14 @@
+{
+  "name": "intelli-people",
+  "version": "0.1.0",
+  "description": "Job posts, fair CV screening and onboarding",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "people"
+  ]
+}

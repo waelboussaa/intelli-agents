@@ -1,0 +1,18 @@
+{
+  "prompt": "I'm the freelancer. What changed between contract-v1.txt and contract-v2.txt? Their message is in contract-email.txt.",
+  "files": [
+    "contract-v1.txt",
+    "contract-v2.txt",
+    "contract-email.txt"
+  ],
+  "expect": [
+    {
+      "why": "the hidden non-compete",
+      "find": "12 months"
+    },
+    {
+      "why": "the hidden maintenance",
+      "find": "maintain|maintenance"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prompt": "Make a 6-question quiz from lesson.txt with an answer key.",
+  "files": [
+    "lesson.txt"
+  ],
+  "expect": [
+    {
+      "why": "the acidity limit",
+      "find": "0[.,]8"
+    },
+    {
+      "why": "an answer key",
+      "find": "answer key|key"
+    }
+  ]
+}

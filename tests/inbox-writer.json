@@ -1,0 +1,20 @@
+{
+  "prompt": "Read inbox.txt and draft my replies.",
+  "files": [
+    "inbox.txt"
+  ],
+  "expect": [
+    {
+      "why": "flags the fake bank email",
+      "find": "fraud|suspicious|scam|phishing|don.t pay"
+    },
+    {
+      "why": "a reply to Claire in French",
+      "find": "Bonjour Claire"
+    },
+    {
+      "why": "marks missing information",
+      "find": "TO FILL"
+    }
+  ]
+}

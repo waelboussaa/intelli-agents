@@ -1,0 +1,16 @@
+{
+  "prompt": "Improve the texts in texts.json.",
+  "files": [
+    "texts.json"
+  ],
+  "expect": [
+    {
+      "why": "keeps the variable",
+      "find": "\\{count\\}"
+    },
+    {
+      "why": "says what is too big",
+      "find": "large|big|size"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "prompt": "Write my follow-ups from deals.txt.",
+  "files": [
+    "deals.txt"
+  ],
+  "expect": [
+    {
+      "why": "answers the doubt about training",
+      "find": "secretary"
+    },
+    {
+      "why": "the user owes Olfa examples",
+      "find": "you owe|your (move|turn)|owes? her|haven.t (answered|replied|sent)|waiting (on|for) you|you (still )?need|ball is"
+    },
+    {
+      "why": "drops Nabil",
+      "find": "drop|don.t (write|contact|send)|no message|nothing"
+    }
+  ]
+}

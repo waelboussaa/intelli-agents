@@ -1,0 +1,16 @@
+{
+  "prompt": "Make me a revision plan from exam.txt.",
+  "files": [
+    "exam.txt"
+  ],
+  "expect": [
+    {
+      "why": "starts with probability",
+      "find": "probability"
+    },
+    {
+      "why": "active recall",
+      "find": "recall|without notes|from memory"
+    }
+  ]
+}

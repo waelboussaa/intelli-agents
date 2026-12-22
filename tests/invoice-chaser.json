@@ -1,0 +1,24 @@
+{
+  "prompt": "Who owes me money? Use invoices.csv, today is 2026-12-22. Draft the reminders.",
+  "files": [
+    "invoices.csv"
+  ],
+  "expect": [
+    {
+      "why": "Studio Carthage's total",
+      "find": "2[\\s.,  ]?000"
+    },
+    {
+      "why": "days late for F-102",
+      "find": "\\b42\\b"
+    },
+    {
+      "why": "the invoice without a due date",
+      "find": "F-106"
+    },
+    {
+      "why": "marks missing information",
+      "find": "TO FILL"
+    }
+  ]
+}

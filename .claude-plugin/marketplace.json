@@ -1,14 +1,74 @@
 {
   "name": "intelli-agents",
-  "description": "Open-source Claude Code agents for freelancers and small businesses",
+  "description": "Open-source Claude Code agents for twelve fields of work, each one tested",
   "owner": {
     "name": "Wael Boussaa"
   },
   "plugins": [
     {
-      "name": "intelli-agents",
-      "source": "./plugins/intelli-agents",
-      "description": "Six agents: research, proposals, inbox replies, content, reports and invoice reminders. They answer in English, French, Arabic and Tunisian Derja."
+      "name": "intelli-office",
+      "source": "./plugins/intelli-office",
+      "description": "Research, inbox replies, meeting summaries and reports"
+    },
+    {
+      "name": "intelli-sales",
+      "source": "./plugins/intelli-sales",
+      "description": "Lead sorting, proposals and follow-ups"
+    },
+    {
+      "name": "intelli-marketing",
+      "source": "./plugins/intelli-marketing",
+      "description": "Posts, campaign plans and SEO reviews"
+    },
+    {
+      "name": "intelli-finance",
+      "source": "./plugins/intelli-finance",
+      "description": "Payment reminders, expense sorting and cash forecasts"
+    },
+    {
+      "name": "intelli-developer",
+      "source": "./plugins/intelli-developer",
+      "description": "Code review, bug hunting, tests and docs"
+    },
+    {
+      "name": "intelli-design",
+      "source": "./plugins/intelli-design",
+      "description": "Interface reviews, product wording and design briefs"
+    },
+    {
+      "name": "intelli-data",
+      "source": "./plugins/intelli-data",
+      "description": "Data cleaning, analysis and survey reading"
+    },
+    {
+      "name": "intelli-people",
+      "source": "./plugins/intelli-people",
+      "description": "Job posts, fair CV screening and onboarding"
+    },
+    {
+      "name": "intelli-education",
+      "source": "./plugins/intelli-education",
+      "description": "Study plans, quizzes and lesson plans"
+    },
+    {
+      "name": "intelli-support",
+      "source": "./plugins/intelli-support",
+      "description": "Ticket sorting, help articles and review replies"
+    },
+    {
+      "name": "intelli-legal",
+      "source": "./plugins/intelli-legal",
+      "description": "Contract reading and version comparison, before you see a lawyer"
+    },
+    {
+      "name": "intelli-shop",
+      "source": "./plugins/intelli-shop",
+      "description": "Product pages and stock planning"
+    },
+    {
+      "name": "intelli-all",
+      "source": "./plugins/intelli-all",
+      "description": "Installs the agents of all twelve fields"
     }
   ]
 }

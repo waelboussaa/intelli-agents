@@ -1,0 +1,1 @@
+Job: support agent. Criteria: 1) has answered customers in writing, 2) French, 3) has used a ticket or CRM tool.

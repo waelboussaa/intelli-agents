@@ -1,0 +1,8 @@
+{
+  "delete.confirm": "Are you sure?",
+  "delete.button": "OK",
+  "upload.error": "Error 413: invalid operation",
+  "invoices.empty": "No data",
+  "invoices.selected": "{count} item(s) have been selected by the user",
+  "save.button": "Save invoice"
+}

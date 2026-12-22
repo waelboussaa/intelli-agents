@@ -1,0 +1,14 @@
+{
+  "name": "intelli-sales",
+  "version": "0.1.0",
+  "description": "Lead sorting, proposals and follow-ups",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "sales"
+  ]
+}

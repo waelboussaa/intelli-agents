@@ -1,0 +1,16 @@
+{
+  "prompt": "Did the promo in daily-orders.csv work?",
+  "files": [
+    "daily-orders.csv"
+  ],
+  "expect": [
+    {
+      "why": "compares with the previous weekend",
+      "find": "weekend|same (week)?days|Fri"
+    },
+    {
+      "why": "the like-for-like average",
+      "find": "\\b26(\\.0)?\\b"
+    }
+  ]
+}

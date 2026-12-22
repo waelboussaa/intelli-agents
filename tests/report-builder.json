@@ -1,0 +1,20 @@
+{
+  "prompt": "Weekly report for 14-20 December 2026 from sales.csv.",
+  "files": [
+    "sales.csv"
+  ],
+  "expect": [
+    {
+      "why": "the total without the repeated row",
+      "find": "1[\\s.,  ]?550"
+    },
+    {
+      "why": "the repeated row",
+      "find": "duplicat|repeat|twice"
+    },
+    {
+      "why": "euros kept separate",
+      "find": "180"
+    }
+  ]
+}

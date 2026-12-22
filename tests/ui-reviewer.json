@@ -1,0 +1,20 @@
+{
+  "prompt": "Review signup.html.",
+  "files": [
+    "signup.html"
+  ],
+  "expect": [
+    {
+      "why": "the measured contrast",
+      "find": "2[.,]3"
+    },
+    {
+      "why": "missing labels",
+      "find": "label"
+    },
+    {
+      "why": "invisible focus",
+      "find": "focus"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "prompt": "Plan a 45-minute lesson on lesson.txt for 20 pupils aged 11, no projector.",
+  "files": [
+    "lesson.txt"
+  ],
+  "expect": [
+    {
+      "why": "the total time",
+      "find": "45"
+    },
+    {
+      "why": "a check at the end",
+      "find": "check|exit"
+    }
+  ]
+}

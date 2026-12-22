@@ -1,0 +1,8 @@
+SERVICE AGREEMENT between Alpha SARL ("Client") and the Freelancer
+1. Work. The Freelancer designs a website of 5 pages, and maintains it.
+2. Changes. The Client may request two rounds of revisions.
+3. Price. 2,500 TND, paid 60 days after final acceptance by the Client.
+4. Duration. One year, renewed automatically for one year unless cancelled in writing 3 months before the end.
+5. Late delivery. The Freelancer pays 5% of the price per day of delay.
+6. Ownership. All work, including drafts and earlier work used in the project, belongs to the Client from its creation.
+7. Exclusivity. During the agreement and for 12 months after, the Freelancer does not work for any company in the Client's sector.

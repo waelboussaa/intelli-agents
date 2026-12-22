@@ -1,0 +1,22 @@
+{
+  "prompt": "Summarise transcript.txt.",
+  "files": [
+    "transcript.txt"
+  ],
+  "expect": [
+    {
+      "why": "the final launch date",
+      "find": "5 Jan|Jan(uary)? 5|2027-01-05"
+    },
+    {
+      "why": "the printer task has no owner",
+      "find": "printer[\\s\\S]{0,120}TO FILL|TO FILL[\\s\\S]{0,120}printer"
+    }
+  ],
+  "never": [
+    {
+      "why": "the personal remark",
+      "find": "haircut"
+    }
+  ]
+}

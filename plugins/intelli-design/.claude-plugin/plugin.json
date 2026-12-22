@@ -1,0 +1,14 @@
+{
+  "name": "intelli-design",
+  "version": "0.1.0",
+  "description": "Interface reviews, product wording and design briefs",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "design"
+  ]
+}

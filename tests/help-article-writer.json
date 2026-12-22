@@ -1,0 +1,16 @@
+{
+  "prompt": "Write the help article from help-notes.txt.",
+  "files": [
+    "help-notes.txt"
+  ],
+  "expect": [
+    {
+      "why": "the exact button",
+      "find": "Edit address"
+    },
+    {
+      "why": "marks missing information",
+      "find": "TO FILL"
+    }
+  ]
+}

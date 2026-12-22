@@ -1,0 +1,14 @@
+{
+  "name": "intelli-shop",
+  "version": "0.1.0",
+  "description": "Product pages and stock planning",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "shop"
+  ]
+}

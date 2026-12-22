@@ -1,0 +1,20 @@
+{
+  "prompt": "Plan the campaign in campaign-brief.txt.",
+  "files": [
+    "campaign-brief.txt"
+  ],
+  "expect": [
+    {
+      "why": "the budget total",
+      "find": "300"
+    },
+    {
+      "why": "the WhatsApp list",
+      "find": "WhatsApp"
+    },
+    {
+      "why": "a stop threshold",
+      "find": "stop"
+    }
+  ]
+}

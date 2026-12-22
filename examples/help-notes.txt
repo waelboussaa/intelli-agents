@@ -1,0 +1,4 @@
+People keep asking how to change the delivery address after ordering.
+You can do it from My orders, open the order, button "Edit address". Only while status is "Preparing". Once it is "Shipped" it's impossible in the app.
+After saving, a green message appears (don't remember the exact text). If the button is grey the order is already shipped.
+For shipped orders they should contact support, not sure if by phone or email.

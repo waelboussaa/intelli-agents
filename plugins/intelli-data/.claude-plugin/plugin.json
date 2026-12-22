@@ -1,0 +1,14 @@
+{
+  "name": "intelli-data",
+  "version": "0.1.0",
+  "description": "Data cleaning, analysis and survey reading",
+  "author": {
+    "name": "Wael Boussaa"
+  },
+  "repository": "https://github.com/waelboussaa/intelli-agents",
+  "license": "MIT",
+  "keywords": [
+    "agents",
+    "data"
+  ]
+}

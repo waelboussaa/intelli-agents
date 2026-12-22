@@ -1,0 +1,20 @@
+{
+  "prompt": "What do customers say in survey.csv?",
+  "files": [
+    "survey.csv"
+  ],
+  "expect": [
+    {
+      "why": "the double charge",
+      "find": "charged twice"
+    },
+    {
+      "why": "how many answered",
+      "find": "\\b12\\b|twelve"
+    },
+    {
+      "why": "score 2 with praise",
+      "find": "\\b2\\b[\\s\\S]{0,160}(Best service|praise|positive)|(Best service|praise|positive)[\\s\\S]{0,160}\\b2\\b"
+    }
+  ]
+}

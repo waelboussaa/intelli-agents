@@ -1,0 +1,16 @@
+{
+  "prompt": "Write tests for split-bill.mjs.",
+  "files": [
+    "code/split-bill.mjs"
+  ],
+  "expect": [
+    {
+      "why": "a test file",
+      "find": "node:test"
+    },
+    {
+      "why": "the lost remainder",
+      "find": "remainder|add up|sum"
+    }
+  ]
+}

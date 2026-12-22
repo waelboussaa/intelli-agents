@@ -1,0 +1,24 @@
+{
+  "prompt": "Write a LinkedIn post in Tunisian Derja (Arabic letters). Facts: I finished a website for a guesthouse in Sidi Bou Said in 3 weeks, and learned that guests prefer a WhatsApp button to a form.",
+  "files": [],
+  "expect": [
+    {
+      "why": "the real detail",
+      "find": "WhatsApp"
+    },
+    {
+      "why": "Derja words",
+      "find": "باش|موش|فما|برشا|توا"
+    }
+  ],
+  "never": [
+    {
+      "why": "Egyptian or Levantine words",
+      "find": "(^|\\s)(عايز|دلوقتي|هيك|كتير|إزاي)(\\s|$)"
+    },
+    {
+      "why": "French words spelled in Arabic letters",
+      "find": "فورمولار|سيت(?=\\s|$)|واتساب"
+    }
+  ]
+}

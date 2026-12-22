@@ -1,0 +1,24 @@
+{
+  "prompt": "What do I reorder? Use stock.csv.",
+  "files": [
+    "stock.csv"
+  ],
+  "expect": [
+    {
+      "why": "candles run out in 10 days",
+      "find": "\\b10\\b"
+    },
+    {
+      "why": "candles: 41 to order",
+      "find": "\\b41\\b"
+    },
+    {
+      "why": "soap is due too",
+      "find": "Soap"
+    },
+    {
+      "why": "missing supplier delay",
+      "find": "can.t tell|missing|unknown"
+    }
+  ]
+}
